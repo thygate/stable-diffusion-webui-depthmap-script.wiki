@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 What can be better, than viewing flat images? Viewing 3D images! Stereoscopy allows you to see objects as if they are present in the real world - you actually perceive their depth, and thus they look more real and captivating. There are many wildly different ways of viewing stereoscopic images (and videos).
 
 ## Viewing in 3D
