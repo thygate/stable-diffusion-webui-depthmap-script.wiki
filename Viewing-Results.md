@@ -33,4 +33,5 @@ Demonstration videos: [1](https://www.youtube.com/watch?v=vfu5yzs_2EU), [2](http
     * Set camera to origin (0, 0, 0) and pointing up to align it with the mesh
     * adjust camera FOV to match the mesh
     * Add a 'Color Attribute' Node and connect it to the shader color input
+
 **Engines in general** Depthmaps can be used as a displacement modifier, creating a 3D shape. This shape may even be 3D printed.
